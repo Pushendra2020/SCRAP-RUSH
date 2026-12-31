@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>SCRAP RUSH • Collect, Chase, Destroy</title>
+    <link rel="icon" href="data:," />
+  </head>
+  <body data-mode="menu">
+    <canvas id="city" aria-label="Foundry district"></canvas>
+    <div id="shade"></div>
+    <main>
+      <div class="eyebrow"><i></i> District 01 &nbsp; / &nbsp; Foundry</div>
+      <h1>SCRAP<br /><em>RUSH</em></h1>
+      <p class="tag">Collect <b>•</b> Chase <b>•</b> Destroy</p>
+      <div class="actions">
+        <button id="play" class="primary">Start run <span>❯❯</span></button>
+        <button id="guide">How to play <span>＋</span></button>
+      </div>
+    </main>
+    <div id="best">Personal best <strong>0</strong></div>
+    <footer>
+      <button id="options">Settings</button><button id="credits">Credits</button
+      ><small>Desktop &nbsp; / &nbsp; Keyboard + mouse</small>
+    </footer>
+    <section id="hud">
+      <div id="readout">
+        <div><b id="hp"></b><span id="scrap"></span></div>
+        <div class="track"><div id="health"></div></div>
+        <div id="armament"><label id="weapon">Arc Laser</label><label id="temp"></label></div>
+        <div class="track"><div id="heat"></div></div>
+      </div>
+      <div id="points">
+        <span id="clock"></span> <b id="score"></b>
+        <div id="threat"></div>
+      </div>
+      <button id="pause" aria-label="Pause">Ⅱ</button>
+      <div id="dash">
+        <strong id="speed"></strong> KM/H
+        <div class="track"><div id="boost"></div></div>
+        <label id="boostLabel"></label>
+      </div>
+      <div id="notice"></div>
+      <div id="tip">WASD drive · Space drift · Hold left click to fire</div>
+      <div id="indicators"></div>
+      <div id="location"></div>
+      <div id="service"></div>
+      <div id="repairTag" hidden></div>
+    </section>
+    <aside id="previewLabel">Garage &nbsp; / &nbsp; Loadout preview<span id="previewName"></span></aside>
+    <dialog>
+      <div class="eyebrow"><i></i> Scrap Rush</div>
+      <h2></h2>
+      <div id="content"></div>
+      <div id="preferences" hidden>
+        <label
+          >Graphics<select id="quality">
+            <option value="high">High</option>
+            <option value="medium">Medium</option>
+            <option value="low">Low</option>
+          </select></label
+        >
+        <label>Reduce motion and effects<input id="reduced" type="checkbox" /></label>
+        <label>Aim assist<input id="assist" type="checkbox" /></label>
+        <label>Music volume<input id="music" type="range" min="0" max="100" /></label>
+        <label>Mute sound<input id="mute" type="checkbox" /></label>
+        <label>Effects volume<input id="volume" type="range" min="0" max="100" /></label>
+      </div>
+      <button id="confirm" class="primary"></button>
+      <button id="home">Main menu</button>
+    </dialog>
+    <div id="loading">Starting engine…</div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
